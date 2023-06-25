@@ -118,4 +118,6 @@ if __name__ == '__main__':
 		print "Content-Type: text/plain"
 		print
 		import cgi
+import utils.transport
+import utils.session
 		cgi.print_exception()
